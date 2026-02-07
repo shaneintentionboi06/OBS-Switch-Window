@@ -1,0 +1,12 @@
+[project]
+name = "obs-switch"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "obsws-python>=1.8.0",
+    "pyautogui>=0.9.54",
+    "textual>=7.3.0",
+    "textual-dev>=1.8.0",
+]
